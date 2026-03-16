@@ -1,4 +1,7 @@
+## Lightning-Compatible Visdom Logger
 
+> **My contribution:** A Lightning-compatible Visdom logger with gradient monitoring.
+> Check it out here: **[example/lightning_logger](example/lightning_logger/)**
 
 <h3 align="center">
     <br/>
